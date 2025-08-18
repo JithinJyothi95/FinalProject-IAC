@@ -1,0 +1,24 @@
+# Terraform local state
+*.tfstate
+*.tfstate.*
+.terraform/
+.terraform.lock.hcl
+
+awscliv2.zip
+aws/
+dist/
+
+# Sensitive files
+*.pem
+*.key
+*.pub
+*.zip
+
+# System files
+*.log
+.DS_Store
+
+# Environment files
+*.tfvars
+*.tfvars.json
+
